@@ -1,0 +1,46 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Переменные окружения и секреты
+.env
+.env.*
+!.env.example
+
+# Учётные данные Google (путь в .env, файл локальный)
+*-credentials*.json
+*service*account*.json
+client_secrets.json
+
+# Логи
+*.log
+logs/
+
+# Байткод и кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Кэши инструментов
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Сборка и дистрибутивы
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
